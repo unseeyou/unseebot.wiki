@@ -5,16 +5,3 @@ in the discord chat, when you have added unseebot, run >help to see all the comm
 
 # step 2
 there is no step 2
-
-
-
-
-
-
-
-
-
-
-
-
-hi

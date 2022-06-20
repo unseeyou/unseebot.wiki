@@ -6,6 +6,7 @@ the directory should look like this:
 main folder:
 > main.py
 >> cogs folder
+>> cog files (make sure you unzip everything)
 
 ## step 2
 run `main.py`

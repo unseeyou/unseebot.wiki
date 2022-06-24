@@ -1,1 +1,1 @@
-.
+pls ping me on discord if the bot does not work or you have any questions.

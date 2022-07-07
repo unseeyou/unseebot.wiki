@@ -6,8 +6,8 @@ the directory should look like this:
 main folder:
 > main.py
 >> cogs folder
->>> hystats-data (folder)
->>> tts-files (folder)
+>>> hystats-data (folder) + 
+>>> tts-files (folder) + 
 >>> cog files (make sure you unzip everything)
 
 ## step 2

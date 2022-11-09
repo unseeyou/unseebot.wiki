@@ -4,11 +4,11 @@ download `main.py` and the `cogs` folder. have both in the same directory
 the directory should look like this:
 
 main folder:
-> main.py
->> cogs folder
+> main.py + ffmpeg.exe
+>> cogs folder with all the cogs in it
 >>> hystats-data (folder) + 
 >>> tts-files (folder) + 
->>> cog files (make sure you unzip everything)
+>>> cog files (make sure you unzip everything) music folder (leave empty)
 
 ## step 2
 run `main.py`

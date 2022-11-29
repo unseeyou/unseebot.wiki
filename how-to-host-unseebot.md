@@ -8,7 +8,7 @@ main folder:
 >> cogs folder with all the cogs in it
 >>> hystats-data (folder) + 
 >>> tts-files (folder) + 
->>> cog files (make sure you unzip everything) music folder (leave empty)
+>>> cog files (make sure you unzip everything)
 
 ## step 2
 run `main.py`

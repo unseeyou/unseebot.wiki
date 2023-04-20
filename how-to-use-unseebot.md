@@ -4,4 +4,4 @@ this page is full of interesting information and very helpful advice when it com
 in the discord chat, when you have added unseebot, run `>help` or `/help` to see all the commands.
 `
 # step 2
-there is no step 2
+use the desired command

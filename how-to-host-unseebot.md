@@ -4,7 +4,7 @@ download `main.py` and the `cogs` folder. have both in the same directory
 the directory should look like this:
 
 main folder:
-> main.py + ffmpeg.exe
+> main.py + ffmpeg
 >> cogs folder with all the cogs in it
 >>> hystats-data (folder) + 
 >>> tts-files (folder) + 
